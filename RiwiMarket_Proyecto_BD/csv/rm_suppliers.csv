@@ -1,0 +1,8 @@
+supplier_id,supplier_name,phone,email,city_id
+1,Distribuidora ABC S.A.S,3011234567,contacto@abc.com,1
+2,Lacteos del Valle Ltda,3157654321,ventas@lacteosvalle.com,3
+3,Bebidas El Manantial S.A.S,3204561122,info@manantial.co,2
+4,Snacks Nacionales S.A.S,3012223344,contacto@snacksn.com,4
+5,Aseo Total S.A.S,3187891234,ventas@aseototal.com,5
+6,Granos y Cereales del Pais S.A.S,3009988776,info@granospais.com,1
+7,Enlatados Andinos S.A.S,3175551122,ventas@enlatadosandinos.com,3

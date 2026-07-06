@@ -1,0 +1,19 @@
+product_id,product_name,category_id,brand_id,supplier_id,unit_price
+1,Leche Entera 1L,1,1,1,3200.0
+2,Leche Deslactosada 1L,1,1,1,3400.0
+3,Queso Campesino 500g,1,1,1,7200.0
+4,Yogurt Fresa 200g,1,2,2,2100.0
+5,Yogurt Mora 200g,1,2,2,2100.0
+6,Mantequilla 250g,1,2,2,4300.0
+7,Agua Sin Gas 600ml,2,3,3,1500.0
+8,Agua Con Gas 600ml,2,3,3,1600.0
+9,Jugo de Naranja 1L,2,4,3,2600.0
+10,Papas Fritas 150g,3,5,4,2800.0
+11,Galletas Saladas 200g,3,5,4,2200.0
+12,Jabon Liquido 1L,4,6,5,6500.0
+13,Detergente 2kg,4,6,5,9800.0
+14,Cloro 1L,4,6,5,3300.0
+15,Arroz Blanco 1kg,5,7,6,3100.0
+16,Frijol Rojo 500g,5,7,6,4200.0
+17,Atun en Lata 170g,6,8,7,3500.0
+18,Sardinas en Lata 155g,6,8,7,3200.0
